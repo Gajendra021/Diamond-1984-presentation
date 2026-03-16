@@ -1,0 +1,1311 @@
+---
+title: "Financial Intermediation and Delegated Monitoring"
+subtitle: "Understanding Why Banks Exist"
+author: "Douglas W. Diamond (1984)"
+date: today
+format:
+  revealjs:
+    theme: serif
+    slide-number: true
+    chalkboard: true
+    preview-links: auto
+    incremental: true
+    transition: slide
+    background-transition: fade
+    footer: "FIN 7650 | Presenter: Gajendra Choudhary"
+---
+
+## Roadmap
+
+**🏦 Big Question:** Why do banks exist?
+
+. . .
+
+**Research Questions:**
+
+1. 🚨 What is the problem with lending money? 
+2. 👀 Why monitoring helps but creates new problems?
+3. ✅ How banks solve these problems?
+4. 🚀 Modern applications and extensions
+
+---
+
+## A Simple Story to Start
+::: {style="font-size: 0.75em;"}
+Imagine you have $1,000 to invest...
+
+::: {.fragment}
+
+**Option 1:** Lend directly to your friend who wants to start a business
+
+:::
+
+::: {.fragment}
+**Option 2:** Put it in a bank, which lends to many businesses
+:::
+::: {.fragment}
+<br><br>
+
+<div style="color: #DC143C; font-weight: bold; font-size: 1.2em;">
+<strong>Question:</strong> Which seems safer? Why?
+</div>
+
+:::
+::: {.fragment}
+
+<br><br>
+
+<div style="color: #228B22; font-weight: bold; font-size: 1.2em;">
+<strong>Today's paper explains:</strong> Why Option 2 is better in a very precise, mathematical way!
+</div>
+
+:::
+:::
+---
+
+## Part 1: The Lending Problem {background-color="#43464B" style="margin-top: 0; padding-top: 2em;"}
+
+## The Basic Setup
+::: {style="font-size: 0.75em;"}
+**Cast of Characters:**
+
+::: {.fragment}
+<br>
+
+| 💡 **Entrepreneurs** | 💰 **Lenders (Depositors)** |
+|:---:|:---:|
+| Have great business ideas | Have money |
+| **But NO money** 💸 | **But NO business ideas** 💭 |
+:::
+
+::: {.fragment}
+<br>
+
+⚖️ **Everyone is risk-neutral:** Only care about expected returns, not risk
+:::
+
+::: {.fragment}
+<br>
+
+<div style="text-align: center;">
+<span style="color: #FF4444; font-size: 2em;">🚨</span><br>
+<span style="color: #FF4444; font-weight: bold; font-size: 1.3em;">
+THE PROBLEM: How do they work together?
+</span>
+</div>
+
+:::
+:::
+---
+
+## A Numerical Example
+::: {style="font-size: 0.75em;"}
+**Sarah's Bakery:**
+
+- Needs: $10,000 to start
+- Project return: Random!
+  - 50% chance: $15,000 (success!)
+  - 50% chance: $5,000 (struggle)
+- Expected return: (0.5 × $15,000) + (0.5 × $5,000) = $10,000
+
+::: {.fragment}
+
+**Market interest rate (R):** 8%
+
+- Lenders need: $10,000 × 1.08 = $10,800 back in expectation
+:::
+::: {.fragment}
+
+**Sarah's expected profit:** $10,000 - $10,800 = -$800
+
+**Problem:** Negative expected profit, but we said expected return is $10,000!
+:::
+:::
+---
+
+## The Information Problem
+::: {style="font-size: 0.75em;"}
+**Here's the catch:**
+
+::: {.fragment}
+
+
+Only Sarah can see the actual outcome!
+:::
+
+::: {.fragment}
+
+**What could Sarah do?**
+
+- Actual outcome: $15,000
+- Sarah claims: "Sorry, I only made $5,000"
+- Keeps the difference: $10,000 for herself!
+:::
+::: {.fragment}
+
+**This is called:** *Ex-post information asymmetry*
+
+- "Ex-post" = after the fact
+- "Information asymmetry" = one person knows more than another
+:::
+:::
+---
+
+## Why This Matters?
+
+**Without solving this problem:**
+
+1. Lenders won't lend (they expect to be cheated)
+2. Entrepreneurs can't start businesses
+3. Economic growth stops!
+
+. . .
+
+**Diamond's contribution:** <span style="color: #228B22; font-weight: bold;">Shows how banks solve this problem</span>
+
+
+---
+
+## Two Possible Solutions
+::: {style="font-size: 0.75em;"}
+<span style="color: #228B22; font-weight: bold;">**Solution 1: Penalties (Bankruptcy Costs)**</span>
+
+- If Sarah pays too little, she faces penalties
+- Loss of reputation, legal costs, time in court
+- <span style="color: #DC143C; font-weight: bold;">Problem:</span> These penalties hurt Sarah but don't help lenders (deadweight loss)
+
+::: {.fragment}
+
+<span style="color: #228B22; font-weight: bold;">**Solution 2: Monitoring**</span>
+
+- Lenders spend resources (cost K) to verify Sarah's actual outcome
+- <span style="color: #DC143C; font-weight: bold;">Problem:</span> Expensive, especially with many lenders!
+:::
+::: {.fragment}
+**Question:** Which is better? It depends!
+:::
+:::
+---
+
+## Part 2: The Math of Contracts {background-color="#43464B" }
+
+## The Optimal Contract (Proposition 1)
+::: {style="font-size: 0.75em;"}
+Diamond proves the best contract is **debt with bankruptcy penalties**
+
+::: {.fragment}
+
+**Contract structure:**
+
+- Face value: h (the amount Sarah promises to pay)
+- If actual return ȳ ≥ h: Sarah pays h
+- If actual return ȳ < h: Sarah pays ȳ and faces penalty φ(ȳ) = h - ȳ
+
+:::
+::: {.fragment}
+
+**Intuition:** 
+
+- When Sarah can pay, she pays the fixed amount
+- When she can't pay, she pays everything and faces a penalty for the shortfall
+:::
+:::
+---
+
+## Why Debt?
+::: {style="font-size: 0.75em;"}
+**Key equation (simplified):**
+
+The optimal penalty function that makes Sarah tell the truth:
+
+$$\phi^*(z) = \max(h - z, 0)$$
+
+**Where:**
+
+- z = payment Sarah makes
+- h = debt face value
+- φ*(z) = penalty if payment is less than h
+
+::: {.fragment}
+
+**This says:**
+
+- Pay less than h? Penalty = shortfall
+- Pay h or more? No penalty
+:::
+:::
+---
+
+## Finding the Face Value h
+::: {style="font-size: 0.75em;"}
+**The face value h solves:**
+
+$$P(\tilde{y} < h) \cdot E[\tilde{y}|\tilde{y} < h] + P(\tilde{y} \geq h) \cdot h = R$$
+
+::: {.fragment}
+
+
+**Where:**
+
+(Probability of default × Expected payment when defaulting) + (Probability of no default × Face value) = Required return
+:::
+::: {.fragment}
+
+**Back to Sarah's Bakery:**
+
+- Need to find h such that expected payment = $10,800
+- This determines the "interest rate" on Sarah's debt
+:::
+:::
+---
+
+## Numerical Example: Finding h
+::: {style="font-size: 0.6em;"}
+Sarah's distribution:
+
+- 50% chance of $5,000
+- 50% chance of $15,000
+- Need expected payment = $10,800
+
+::: {.fragment}
+Try h = $12,000:
+
+- If ȳ = $5,000: Pay $5,000, penalty = $7,000
+- If ȳ = $15,000: Pay $12,000, no penalty
+- Expected payment: 0.5($5,000) + 0.5($12,000) = $8,500 ✗
+:::
+
+::: {.fragment}
+Try h = $16,000:
+
+- If ȳ = $5,000: Pay $5,000, penalty = $11,000
+- If ȳ = $15,000: Pay $15,000, penalty = $1,000
+- Expected payment: 0.5($5,000) + 0.5($15,000) = $10,000 ✗
+:::
+::: {.fragment}
+**Need to solve the equation exactly!**
+:::
+:::
+---
+
+## The Cost of This Contract
+::: {style="font-size: 0.7em;"}
+**Deadweight cost:**
+
+Expected penalty = $E[\phi^*(\tilde{y})]$
+
+::: {.fragment}
+**Sarah's expected utility:**
+
+$$E[\tilde{y}] - R - E[\phi^*(\tilde{y})]$$
+:::
+
+::: {.fragment}
+**In our example:**
+
+- Expected return: $10,000
+- Required payment: $10,800
+- Expected penalty: Let's say $2,000.
+:::
+::: {.fragment}
+Sarah's expected profit: $10,000 - $10,800 - $2,000 = -$2,800
+
+**This is costly!** Can we do better?
+:::
+:::
+---
+
+## Part 3: Enter Monitoring {background-color="#43464B"}
+
+## The Monitoring Alternative
+::: {style="font-size: 0.75em;"}
+**New option:** Pay cost K to observe actual outcome ȳ
+
+::: {.fragment}
+
+**Benefits:**
+
+- Can write contract based on true outcome
+- No bankruptcy penalties needed!
+- Sarah gets better risk sharing
+
+:::
+::: {.fragment}
+
+**Costs for Lender:**
+
+- Must pay K up front
+
+:::
+::: {.fragment}
+
+
+**Trade-off:** $K \text{ vs. } E[\phi^*(\tilde{y})]$
+:::
+:::
+---
+
+## The Multiple Lender Problem
+::: {style="font-size: 0.7em;"}
+**Now suppose:** Sarah needs to borrow from m = 100 small lenders
+
+Each lends: $10,000/100 = $100
+
+::: {.fragment}
+**Option 1: Each lender monitors**
+
+- Total monitoring cost: 100 × K
+- If K = $50, total cost = $5,000!
+:::
+
+::: {.fragment}
+**Option 2: Free-rider problem**
+
+- If monitoring costs $50 per lender
+- But each lender only gets 1/100 of the benefit
+- No one monitors!
+:::
+
+::: {.fragment}
+**We need:** Delegated monitoring
+:::
+:::
+---
+
+## The Idea: Delegated Monitoring 
+::: {style="font-size: 0.75em;"}
+**Solution:** One agent monitors on behalf of all lenders
+
+::: {.fragment}
+
+
+**But wait...** A New problem!
+:::
+::: {.fragment}
+
+
+**Who monitors the monitor?**
+
+- The monitor sees Sarah's true outcome
+- Lenders don't see the monitor's information
+- The monitor could lie just like Sarah!
+:::
+::: {.fragment}
+
+
+**This creates:** Delegation costs
+:::
+:::
+---
+
+## The Intermediary Structure
+::: {style="font-size: 0.7em;"}
+
+**A Financial Intermediary (Bank):**
+
+1. Collects deposits from m lenders
+2. Lends to N entrepreneurs
+3. Monitors each entrepreneur (cost K per entrepreneur)
+4. Promises fixed payments to depositors
+
+
+::: {.fragment}
+**Key insight:** The bank faces the same problem as entrepreneurs!
+
+- Bank receives payments from entrepreneurs (unobserved)
+- Must pay depositors
+- Could claim low returns and keep the difference
+:::
+:::
+---
+
+## Part 4: Diversification to the Rescue {background-color="#43464B"}
+
+## The Power of Diversification
+::: {style="font-size: 0.75em;"}
+**Key result (Proposition 2):**
+
+As the number of entrepreneurs N → ∞, delegation costs → 0!
+
+::: {.fragment}
+
+**Why?** Law of Large Numbers
+
+- With many independent projects, total returns become very predictable
+- Bank can almost always pay depositors
+- Bankruptcy penalties rarely incurred
+:::
+:::
+---
+
+## A Concrete Example
+
+::: {style="font-size: 0.65em;"}
+
+::: {.fragment}
+**Bank with 1 entrepreneur:**
+
+- Same problem as entrepreneur borrowing directly
+- Delegation costs = Bankruptcy costs
+- <span style="color: #DC143C; font-weight: bold;">No advantage to having a bank!</span>
+
+:::
+
+::: {.fragment}
+**Bank with 2 entrepreneurs:**
+
+Each project independently:
+
+- 50% chance: $15,000
+- 50% chance: $5,000
+:::
+
+::: {.fragment}
+**Combined outcomes:**
+
+| Both succeed | One succeeds | Both fail | 
+|-------------|--------------|-----------|
+| $30,000 (25%) | $20,000 (50%) | $10,000 (25%) |
+:::
+
+::: {.fragment}
+Expected value: $20,000 (same)
+
+But **much more concentrated** around the mean!
+:::
+
+:::
+
+---
+
+## Visualizing Diversification
+::: {style="font-size: 0.7em;"}
+
+**Distribution becomes tighter with more projects:**
+<div style="background: linear-gradient(to bottom, #f8f9fa, #e9ecef); padding: 2em; border-radius: 10px; font-family: monospace;">
+
+<div style="margin-bottom: 1.5em;">
+<span style="color: #DC143C; font-weight: bold; font-size: 1.1em;">1 Project:</span>
+<span style="color: #DC143C;">|————————●————————|</span>
+<span style="color: #666; font-style: italic;">(wide spread)</span><br>
+<span style="margin-left: 6em; color: #DC143C;">$5K&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;$15K</span>
+</div>
+
+<div style="margin-bottom: 1.5em;">
+<span style="color: #FF8C00; font-weight: bold; font-size: 1.1em;">10 Projects:</span>
+<span style="color: #FF8C00;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|————●————|</span>
+<span style="color: #666; font-style: italic;">(narrower)</span><br>
+<span style="margin-left: 10em; color: #FF8C00;">$8K&nbsp;&nbsp;$10K&nbsp;&nbsp;$12K</span>
+</div>
+
+<div>
+<span style="color: #228B22; font-weight: bold; font-size: 1.1em;">100 Projects:</span>
+<span style="color: #228B22;">&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|●|</span>
+<span style="color: #666; font-style: italic;">(very narrow)</span><br>
+<span style="margin-left: 10em; color: #228B22;">$9.5K&nbsp;$10K&nbsp;$10.5K</span>
+</div>
+
+</div>
+
+::: {.fragment}
+
+**Law of Large Numbers in action:**
+
+Average return converges to expected value ($10K)
+:::
+:::
+---
+
+## The Math: Why Delegation Costs Vanish
+::: {style="font-size: 0.65em;"}
+**Bank's aggregate receipts from N entrepreneurs:**
+
+$$G_N = \sum_{i=1}^N g_i(\tilde{y}_i)$$
+
+::: {.fragment}
+
+**Bank must pay depositors:** $N \cdot R$
+
+:::
+::: {.fragment}
+
+**By Law of Large Numbers:**
+
+$$\frac{G_N}{N} \xrightarrow{p} E[g(\tilde{y})] = R + K + D_N$$
+
+:::
+::: {.fragment}
+**As N increases:**
+
+- Probability that $G_N < N \cdot R$ → 0
+- Expected bankruptcy penalty → 0
+- Delegation cost $D_N$ → 0
+:::
+:::
+---
+
+## Numerical Example: Delegation Costs
+::: {style="font-size: 0.65em;"}
+**Setup:**
+- Each project: 50% × $15K, 50% × $5K
+- Expected value per project: $10K
+- Bank pays K = $100 to monitor each
+- Must return R = $10,800 to depositors per project
+
+::: {.fragment}
+
+
+**With N=1:**
+
+- High probability of shortfall
+- Delegation cost ≈ $2,000
+:::
+::: {.fragment}
+
+
+**With N=10:**
+
+- Moderate probability of shortfall
+- Delegation cost ≈ $500
+:::
+::: {.fragment}
+
+**With N=100:**
+
+- Very low probability of shortfall
+- Delegation cost ≈ $50
+:::
+:::
+---
+
+## The Optimal Contract for Banks
+::: {style="font-size: 0.75em;"}
+**Result:** Banks use debt contracts with depositors!
+
+::: {.fragment}
+
+**Bank's contract:**
+
+- Promises fixed payment $H_N$ to depositors
+- If can't pay: 
+   - Faces bankruptcy penalty $\Phi_D(Z_N) = \max(H_N - Z_N, 0)$
+:::
+::: {.fragment}
+
+**Key difference from entrepreneurs:**
+
+With many projects, probability of bankruptcy → 0
+
+Therefore, expected penalty → 0
+:::
+:::
+---
+
+## Why This Structure Works
+::: {style="font-size: 0.75em;"}
+**Three ingredients:**
+
+1. **Monitoring:** Bank observes true outcomes (cost K)
+2. **Debt contract with entrepreneurs:** Bank gets predictable payments
+3. **Diversification:** Aggregate payments very predictable
+
+::: {.fragment}
+
+**Result:** 
+
+- Bank can credibly promise depositors fixed returns
+- Delegation costs become negligible
+- Monitoring costs shared efficiently
+:::
+:::
+---
+
+## Part 5: When Does Intermediation Win? {background-color="#43464B"}
+
+## Comparing the Alternatives
+::: {style="font-size: 0.75em;"}
+**Direct lending with penalties:**
+
+Cost per entrepreneur = $E[\phi^*(\tilde{y})]$
+
+::: {.fragment}
+
+
+**Direct lending with monitoring:**
+
+Cost per entrepreneur = $m \cdot K$ (if m lenders each monitor)
+:::
+::: {.fragment}
+
+
+**Intermediation:**
+
+Cost per entrepreneur = $K + D_N$
+:::
+::: {.fragment}
+
+**Intermediation is viable when:**
+
+$$K + D_N \leq \min\{E[\phi^*(\tilde{y})], m \cdot K\}$$
+:::
+:::
+---
+
+## Numerical Comparison
+::: {style="font-size: 0.75em;"}
+**Assume:**
+
+- Expected bankruptcy penalty: E[φ*] = $2,000
+- Monitoring cost: K = $100
+- Number of lenders: m = 100
+- Number of entrepreneurs: N
+
+::: {.fragment}
+
+
+| N | Direct (penalty) | Direct (monitoring) | Intermediation | Winner |
+|---|------------------|---------------------|----------------|---------|
+| 1 | $2,000 | $10,000 | $2,100 | Penalty |
+| 10 | $2,000 | $10,000 | $600 | Intermediation |
+| 100 | $2,000 | $10,000 | $150 | Intermediation |
+| 1000 | $2,000 | $10,000 | $105 | Intermediation |
+
+:::
+::: {.fragment}
+
+**Intermediation dominates with sufficient diversification!**
+:::
+:::
+---
+
+## The Role of Correlation
+::: {style="font-size: 0.7em;"}
+**Diamond's setup:** Projects are independent
+
+::: {.fragment}
+
+**What if projects are correlated?**
+
+**Example:** All bakeries affected by flour prices
+:::
+::: {.fragment}
+
+
+**Diamond's Extension (Corollary to Prop 2):**
+
+If returns can be written as:
+$$\tilde{y}_i = \sum_{j=1}^M \beta_{ij} F_j + \tilde{\epsilon}_i$$
+
+Where:
+
+- $F_j$ are observable common factors
+- $\tilde{\epsilon}_i$ are independent firm-specific risks
+:::
+::: {.fragment}
+
+
+**Then:** Bank can hedge observable risks, still benefits from diversifying firm-specific risks!
+:::
+:::
+---
+
+## Modern Application: Hedging
+::: {style="font-size: 0.75em;"}
+**Practical implication:**
+
+Banks should:
+
+- Bear firm-specific risks (need to for monitoring incentives)
+- Hedge systematic risks (interest rates, macroeconomic factors)
+
+::: {.fragment}
+
+**Example:**
+
+- Bank lends at fixed rates to many small businesses
+- Small business risk: Idiosyncratic (diversifiable)
+- Interest rate risk: Systematic (should hedge)
+:::
+::: {.fragment}
+
+**Tool:** Interest rate futures, swaps
+:::
+:::
+---
+
+## Part 6: Risk Aversion Extension {background-color="#43464B"}
+
+## What If Agents Are Risk Averse?
+
+**Diamond's baseline:** Everyone is risk-neutral
+
+. . .
+
+**Section 4 extension:** What if agents are risk-averse?
+
+. . .
+
+**Two types of diversification:**
+
+1. **Subdividing risks:** Sharing each project among many agents
+2. **Adding risks:** One agent takes on more independent projects
+
+---
+
+## Diversification by Subdividing
+::: {style="font-size: 0.65em;"}
+**Setup:**
+
+- N bankers in the intermediary
+- Each observes all N projects
+- Each retains 1/N share of each project
+- No incentive problems within the bank
+
+::: {.fragment}
+
+
+**Result:**
+
+Each banker's risk: $\sigma^2/N$
+
+As N → ∞, each banker bears negligible risk
+:::
+::: {.fragment}
+
+**This is standard diversification:** Works for any risk-averse preferences
+:::
+:::
+---
+
+## Diversification by Adding Risks
+::: {style="font-size: 0.75em;"}
+**Setup:**
+
+- Single risk-averse banker
+- Takes on N independent projects
+- Each project same size
+
+::: {.fragment}
+
+**Question:** Does this help?
+:::
+::: {.fragment}
+
+
+**Answer:** It depends on the utility function!
+:::
+::: {.fragment}
+
+**Samuelson's "Fallacy of Large Numbers":**
+
+Not all utility functions exhibit decreasing risk aversion per project as projects are added
+:::
+:::
+---
+
+## When Does Adding Risks Help?
+::: {style="font-size: 0.7em;"}
+**Diamond shows sufficient conditions:**
+
+If utility function U(W) satisfies:
+
+1. $U'''(W) > 0$ (prudence)
+2. $U''''(W) \leq 0$ 
+3. Decreasing absolute risk aversion
+
+::: {.fragment}
+
+
+**Then:** Risk premium per project decreases as independent projects are added
+:::
+::: {.fragment}
+
+
+**Economic intuition:**
+
+- Higher wealth → lower risk aversion
+- Adding profitable projects increases wealth
+- Makes agent more willing to bear each project's risk
+:::
+:::
+---
+
+## Example: Exponential vs. Other Utilities
+::: {style="font-size: 0.7em;"}
+**Exponential utility:** $U(W) = -e^{-bW}$
+
+- Constant absolute risk aversion
+- Adding projects: **No benefit**
+- Risk premium per project: **Unchanged**
+
+::: {.fragment}
+
+
+**Power utility:** $U(W) = \frac{W^{1-\gamma}}{1-\gamma}$
+
+- Decreasing relative risk aversion
+- Adding projects: **Helps!**
+- Risk premium per project: **Decreases**
+:::
+:::
+---
+
+## Part 7: Connection to Literature {background-color="#43464B"}
+
+## Building on Previous Work
+
+**Key predecessors:**
+
+1. **Townsend (1979):** Costly state verification
+   - Optimal to monitor only in some states
+   - Diamond: Always monitor, but delegate it
+
+. . .
+
+2. **Leland-Pyle (1977):** Entrepreneurial signaling
+   - Entrepreneurs signal quality by retaining equity
+   - Diamond analyzes if banks can signal more efficiently
+
+---
+
+## The Leland-Pyle Extension
+
+**Leland-Pyle setup:**
+
+- Entrepreneurs know their project quality
+- Investors don't
+- Entrepreneurs signal by retaining equity (costly due to lack of diversification)
+
+. . .
+
+**Diamond's question:**
+
+Can a bank signal more efficiently by retaining equity in a diversified portfolio?
+
+---
+
+## Diamond's Correction to L-P
+::: {style="font-size: 0.65em;"}
+**Leland-Pyle Proposition III claimed:**
+
+Higher variance → Higher entrepreneur utility
+
+::: {.fragment}
+
+**Diamond shows this is WRONG!**
+
+**Correct result:**
+
+$$\frac{dE[U(W_1)]}{d\sigma_x^2} = -b\left[(1-\alpha)[\log(1-\alpha)+\alpha] + \frac{\alpha^2}{2}\right] < 0$$
+:::
+::: {.fragment}
+
+**Implication:**
+
+- Lower variance → Higher utility
+- Diversification by subdividing **does help** in L-P model
+- Banks can signal at lower cost than individual entrepreneurs
+:::
+:::
+---
+
+## Three Literatures Combined
+::: {style="font-size: 0.65em;"}
+**1. Agency theory (Holmström, Harris-Raviv):**
+
+- When is monitoring valuable?
+- How to provide incentives?
+
+::: {.fragment}
+
+
+**2. Costly state verification (Townsend):**
+
+- Debt contracts as optimal
+- When to verify/monitor?
+:::
+::: {.fragment}
+
+**3. Financial intermediation (Leland-Pyle, Schumpeter):**
+
+- Why do banks exist?
+- What is their comparative advantage?
+:::
+::: {.fragment}
+
+
+**Diamond's contribution:** Unifies these with rigorous analysis of delegation costs
+:::
+:::
+---
+
+## Part 8: Modern Extensions {background-color="#43464B"}
+::: {style="font-size: 0.7em;"}
+## Asset Illiquidity
+
+**Diamond's insight:**
+
+Bank assets are inherently **illiquid**
+
+::: {.fragment}
+
+
+**Why?**
+
+1. Bank has private information about each loan
+2. Transferring a loan requires re-monitoring (duplicate cost K)
+3. Adverse selection: Which loans would bank sell?
+
+:::
+::: {.fragment}
+
+**Connection to Diamond-Dybvig (1983):**
+
+- Banks hold illiquid assets
+- Offer liquid deposits
+- Creates possibility of bank runs!
+:::
+:::
+---
+
+## The 2008 Financial Crisis
+::: {style="font-size: 0.65em;"}
+**Lesson 1: Diversification Failed**
+
+- Banks thought they were diversified
+- But correlation in housing market
+- "Independent" assumption violated!
+
+::: {.fragment}
+
+
+**Lesson 2: Delegation Costs Matter**
+
+- Complex securities (CDOs, MBS)
+- Multiple layers of intermediation
+- Delegation costs multiplied!
+:::
+::: {.fragment}
+
+
+**Lesson 3: Monitoring Broke Down**
+
+- "Originate to distribute" model
+- Originators didn't monitor (planned to sell)
+- Buyers assumed monitoring had occurred
+:::
+:::
+---
+
+## Modern Banking Regulations
+::: {style="font-size: 0.65em;"}
+**Capital Requirements (Basel III):**
+
+Minimum capital = 8-10% of risk-weighted assets
+
+::: {.fragment}
+
+**Diamond's perspective:**
+
+- Higher capital → Lower leverage
+- Lower leverage → Lower probability of bankruptcy
+- Lower delegation costs!
+:::
+::: {.fragment}
+
+**But trade-off:**
+
+- Too much capital → Inefficient
+- Too little capital → Delegation costs rise
+- Optimal level depends on diversification
+:::
+:::
+---
+
+## Fintech and Modern Intermediation
+::: {style="font-size: 0.65em;"}
+**Peer-to-Peer Lending (LendingClub, Prosper):**
+
+- Direct matching of borrowers and lenders
+- Platform monitors and shares information
+- Multiple small lenders per loan
+
+::: {.fragment}
+
+**Diamond's framework:**
+
+- If monitoring costs K fall (technology)
+- If information can be shared cheaply
+- Direct lending becomes more viable!
+:::
+::: {.fragment}
+
+**But:** Delegation costs still exist
+
+- Who verifies platform's information?
+- Platform has incentive to overstate quality
+:::
+:::
+---
+
+## Shadow Banking
+::: {style="font-size: 0.7em;"}
+**Shadow banking system:**
+
+- Non-bank financial intermediaries
+- Money market funds, hedge funds, special purpose vehicles
+
+::: {.fragment}
+
+
+**Diamond's lens:**
+
+- Still doing delegated monitoring
+- But less regulated
+- Potentially higher delegation costs?
+:::
+::: {.fragment}
+
+**2008 showed:**
+
+- Shadow banks failed when diversification assumptions broke
+- No deposit insurance → runs possible
+- Delegation costs were underestimated
+:::
+:::
+---
+
+## Blockchain and Decentralized Finance
+::: {style="font-size: 0.65em;"}
+**The DeFi promise:**
+
+- Smart contracts replace monitoring
+- Transparency replaces trust
+- Automated enforcement
+
+::: {.fragment}
+
+**Diamond's questions:**
+
+1. Do smart contracts eliminate monitoring costs K?
+   - Or just change who bears them?
+
+2. What about delegation costs?
+   - Who writes the smart contract?
+   - Who verifies it's correct?
+
+3. Can diversification work without an intermediary?
+   - Maybe! If information is truly public
+
+:::
+:::
+---
+
+## Part 9: Key Takeaways {background-color="#43464B"}
+
+## The Three Big Ideas
+::: {style="font-size: 0.65em;"}
+**1. Monitoring is valuable but creates delegation problems**
+
+- Direct lending: Either high penalties or high monitoring costs
+- Monitoring by many lenders: Coordination failure
+- Need: Delegated monitoring
+
+::: {.fragment}
+
+
+**2. Diversification solves the delegation problem**
+
+- Law of Large Numbers makes bank returns predictable
+- Predictable returns → Low bankruptcy probability
+- Low bankruptcy probability → Low delegation costs
+
+:::
+::: {.fragment}
+
+
+**3. Debt contracts are optimal**
+
+- For entrepreneurs borrowing from banks
+- For banks borrowing from depositors
+- Debt minimizes the cost of providing incentives
+:::
+:::
+---
+
+## Mathematical Intuition
+::: {style="font-size: 0.65em;"}
+**The key equations tell us:**
+
+::: {.fragment}
+
+**Proposition 1:** $\phi^*(z) = \max(h-z, 0)$
+
+→ Shortfall from promised payment becomes penalty
+
+→ Makes truthful reporting incentive compatible
+
+:::
+::: {.fragment}
+
+**Proposition 2:** $D_N \to 0$ as $N \to \infty$
+
+→ Delegation costs vanish with diversification
+
+→ Makes intermediation viable
+
+:::
+::: {.fragment}
+
+
+**Combined:** Banks can monitor at cost K, with negligible additional delegation costs
+:::
+:::
+---
+
+## When Banks Win
+
+**Banks dominate when:**
+
+::: {style="font-size: 0.65em;"}
+$$K + D_N < \min\{E[\phi^*(\tilde{y})], m \cdot K\}$$
+
+::: {.fragment}
+
+**In words:**
+
+(Monitoring cost + Delegation cost) < min{Penalty cost, Multiple monitoring cost}
+
+:::
+::: {.fragment}
+
+**This happens when:**
+
+1. Projects are numerous (large N)
+2. Projects are independent
+3. Monitoring cost K is significant
+4. Number of lenders m is large
+:::
+:::
+---
+
+## Policy Implications
+::: {style="font-size: 0.65em;"}
+**1. Diversification matters**
+
+- Regulation should encourage diversification
+- But watch for hidden correlations!
+
+::: {.fragment}
+
+
+**2. Monitoring needs incentives**
+
+- Banks must have "skin in the game"
+- Capital requirements serve this purpose
+:::
+::: {.fragment}
+
+
+**3. Leverage is a double-edged sword**
+
+- High leverage efficient when diversified
+- High leverage dangerous when correlation underestimated
+:::
+::: {.fragment}
+
+
+**4. Transparency isn't everything**
+
+- Some private information is efficient
+- Over-disclosure can reduce monitoring incentives
+:::
+:::
+---
+
+## What Diamond Didn't Address
+::: {style="font-size: 0.6em;"}
+**Open questions:**
+
+::: {.fragment}
+
+
+**1. Dynamics**
+
+- Paper is static (one period)
+- Real banks face repeated lending
+:::
+::: {.fragment}
+
+
+**2. Competition**
+
+- What happens with many banks?
+- How do they compete?
+:::
+::: {.fragment}
+
+**3. Regulation**
+
+- Should banks be regulated differently?
+- Deposit insurance effects?
+:::
+::: {.fragment}
+
+**4. Macroeconomic effects**
+
+- What if all banks fail together?
+- Systemic risk?
+:::
+:::
+---
+
+
+# Conclusion {background-color="#43464B"}
+
+## What We've Learned
+::: {style="font-size: 0.75em;"}
+**Diamond's paper shows:**
+
+1. **Why banks exist:** To solve the monitoring delegation problem
+2. **How they work:** Through diversification that reduces delegation costs
+3. **What structure they use:** Debt contracts with depositors
+4. **When they're optimal:** When monitoring is valuable and diversification is possible
+:::
+---
+
+## The Lasting Impact
+::: {style="font-size: 0.75em;"}
+**This paper has shaped:**
+
+- Banking regulation (capital requirements)
+- Corporate finance (debt vs. equity)
+- Understanding of financial crises
+- Fintech and platform design
+
+::: {.fragment}
+
+**Core insight remains relevant:**
+
+*Diversification doesn't just reduce risk—it solves agency problems!*
+:::
+:::
+---
+
+## 
+
+<div style="text-align: center; margin-top: 5em;">
+
+<div style="font-size: 3em; margin-bottom: 0.5em;">
+🙏
+</div>
+
+<div style="font-size: 2.5em; font-weight: bold; color: #2C3E50; margin-bottom: 1em;">
+Thank You!
+</div>
+
+<div style="font-size: 1.5em; color: #34495E;">
+💬 Questions are welcome
+</div>
+
+</div>
